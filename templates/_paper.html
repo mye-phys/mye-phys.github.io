@@ -1,0 +1,6 @@
+{% macro paper(p) %}
+<li id="{{ p.key }}">
+  <a class="paper-title" href="{{ p.url }}">{{ p.title }}</a>
+  <div class="paper-meta">{{ p.authors }}<br>{{ p.venue }}{% if p.note %}, <span class="note">{{ p.note }}</span>{% endif %}{% if p.arxiv %} &middot; <a href="{{ p.arxiv }}">arXiv</a>{% endif %}</div>
+</li>
+{% endmacro %}

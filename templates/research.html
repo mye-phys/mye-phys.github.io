@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Research | {% endblock %}
+{% block content %}
+<h1>Research</h1>
+<p>{{ intro }}</p>
+{% for t in topics %}
+<a class="topic-card" href="research/{{ t.slug }}.html">
+  {% if t.figure %}<img src="{{ t.figure }}" alt="">{% endif %}
+  <span class="topic-card-text">
+    <span class="topic-card-title">{{ t.long_title }}</span>
+    <span class="topic-card-summary">{{ t.summary }}</span>
+  </span>
+</a>
+{% endfor %}
+<p class="small muted funding">{{ site.funding }}</p>
+{% endblock %}

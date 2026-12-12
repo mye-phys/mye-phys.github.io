@@ -1,0 +1,167 @@
+# Teaching page and course pages.
+# Course list source: "Teaching and Mentoring" in ../../CV_MYe.tex (enrollments intentionally not shown).
+# Course pages were carried over from the old Google Site on 2026-12-11. The lecture links point to
+# Google Drive files, which must stay shared ("anyone with the link") for the links to work.
+# Each course with a `slug` gets its own page at teaching/<slug>.html.
+
+archival_note: >-
+  The lecture notes on this page are from a course taught before April 24, 2026. They are provided for archival
+  and reference purposes only and may not meet current web accessibility standards under the updated ADA Title II
+  rule.
+
+courses:
+  - term: Fall 2026
+    number: PHYS 4010
+    name: Physics V
+
+  - term: Spring 2026
+    number: PHYS 7230
+    name: Quantum Theory II
+    slug: quantum-theory-ii-spring-2026
+    instructor: "Mengxing Ye (JFB 305)"
+    time: "MW 12:55&ndash;2:50 PM"
+    location: LSSB W4202
+    textbook: >-
+      J. J. Sakurai and J. Napolitano, <i>Modern Quantum Mechanics</i>, 2nd ed. (Cambridge University Press, 2017),
+      ISBN 978-1108422413. Any edition is fine; homework and the syllabus follow the 2nd edition.
+    syllabus:
+      - "Weeks 1&ndash;7: review of Ch. 4 (symmetries); Ch. 5 (perturbation theory); Berry phase"
+      - "Weeks 8&ndash;14: Ch. 6 (scattering theory)"
+      - "Weeks 14&ndash;15: Ch. 7 (identical particles); path integral"
+      - "Week 16: review"
+    see_also: {label: "Spring 2025 schedule and notes", slug: quantum-theory-ii-spring-2025}
+    schedule:
+      - {week: 1, date: 01/05/26, topic: "Review: symmetries in QM", reading: "Ch. 4", links: [{label: notes, url: "https://drive.google.com/file/d/1-MKKRU8PS1gTx5fl4j4oyMFCGz55c27g/view?usp=drive_link"}]}
+      - {week: 1, date: 01/07/26, topic: "Review: symmetries in QM (time reversal, lattice translation); time-independent perturbation theory", reading: "Ch. 4, 5.1", links: [{label: notes, url: "https://drive.google.com/file/d/1OKmi5BB17DLF-blf-CUoiIVWYVmKDakW/view?usp=drive_link"}]}
+      - {week: 2, date: 01/12/26, topic: "Time-independent perturbation theory: non-degenerate case", reading: "5.1", links: [{label: notes, url: "https://drive.google.com/file/d/1tvru1MKP8KA8vGM59xVVWRB2FMcyEONo/view?usp=drive_link"}]}
+      - {week: 2, date: 01/14/26, topic: "Non-degenerate case, cont&rsquo;d; degenerate case (see the notes for 01/12 and 01/21)", reading: "5.2"}
+      - {week: 3, date: 01/21/26, topic: "Degenerate case, cont&rsquo;d; application: Stark effect", links: [{label: notes, url: "https://drive.google.com/file/d/1SHo0qDE--uGUf5w-qxwtgqQftJ_bG9GG/view?usp=drive_link"}]}
+      - {week: 4, date: 01/26/26, topic: "Application: hydrogen-like atoms", reading: "5.3", links: [{label: notes, url: "https://drive.google.com/file/d/17qfAkBMnSOmeht2JTMNmlfa8jwnewp1q/view?usp=drive_link"}]}
+      - {week: 4, date: 01/28/26, topic: "Hydrogen-like atoms, cont&rsquo;d; variational method", reading: "5.3, 5.4", links: [{label: notes, url: "https://drive.google.com/file/d/1SnxFh_ThzbjRs6kw8BE0IAbxmKKvA2hD/view?usp=drive_link"}]}
+      - {week: 5, date: 02/02/26, topic: "Berry phase in QM", reading: "3rd ed. 5.6; 2nd ed. Supplement I; additional reading: D. Tong, <a href=\"https://www.damtp.cam.ac.uk/user/tong/qhe/qhe.pdf\">Lectures on the Quantum Hall Effect</a>, Ch. 1, 2.1, 2.2", links: [{label: notes, url: "https://drive.google.com/file/d/1DXv1FT9jC2Eod8XajivCdNykqAlNWeYF/view?usp=drive_link"}]}
+      - {week: 5, date: 02/04/26, topic: "Time-dependent potential: interaction representation", reading: "5.5", links: [{label: notes, url: "https://drive.google.com/file/d/1qcZ2Sn-Awifwfr31SxeCQ2RQ5wCkvHlH/view?usp=drive_link"}]}
+      - {week: 6, date: 02/09/26, topic: "Time-dependent perturbation theory 1", reading: "5.7", links: [{label: notes, url: "https://drive.google.com/file/d/1zyk3XCMEe2GCPPyb2C8ZJa_GPxelviQD/view?usp=drive_link"}]}
+      - {week: 6, date: 02/11/26, topic: "Time-dependent perturbation theory 2", reading: "5.7, 5.9", links: [{label: notes, url: "https://drive.google.com/file/d/1xpMFPl9R1gPXUbx32QeCm9Y3oZsA6FXO/view?usp=drive_link"}]}
+      - {week: 7, date: 02/18/26, topic: "Time-dependent perturbation theory 3; homework review", reading: "5.9"}
+      - {week: 8, date: 02/23/26, topic: "Introduction to scattering", links: [{label: notes, url: "https://drive.google.com/file/d/1wyZZ6dMUBrwRaWi-fOYcj_fkYm14jI4L/view?usp=drive_link"}]}
+      - {week: 8, date: 02/25/26, topic: "Born approximation; introduction to the Lippmann&ndash;Schwinger equation", links: [{label: notes, url: "https://drive.google.com/file/d/1csyIYKLQ43Ajv8bX7szUGwHto06Eiy_Q/view?usp=drive_link"}]}
+      - {week: 9, date: 03/02/26, topic: "Lippmann&ndash;Schwinger equation: optical theorem; idea of partial waves", links: [{label: notes, url: "https://drive.google.com/file/d/1X8hhsXaGxzh8853D49HBLv9vzyMW-NWU/view?usp=drive_link"}]}
+      - {week: 9, date: 03/04/26, topic: "Partial waves and phase shifts", links: [{label: notes, url: "https://drive.google.com/file/d/1oMJyvj51q6yX2cAii0yuSH4YQX1NM5Br/view?usp=drive_link"}]}
+      - {week: 10, date: "", topic: "Spring break"}
+      - {week: 11, date: 03/16/26, topic: "Solving for the phase shift 1", links: [{label: notes, url: "https://drive.google.com/file/d/16ef3B1i9ZgtC6ca2DqnCIZO-tLKJHRQZ/view?usp=drive_link"}]}
+      - {week: 11, date: 03/18/26, topic: "Solving for the phase shift 2", links: [{label: notes, url: "https://drive.google.com/file/d/12Z820DX9HSGwt-gLzR7sFUPoWnvDk4es/view?usp=drive_link"}]}
+      - {week: 12, date: 03/23/26, topic: "Bound states and resonances 1", links: [{label: notes, url: "https://drive.google.com/file/d/13Cf6TFHCGGnytDaHWlD2IrF-2tM7I4wp/view?usp=drive_link"}, {label: Mathematica notebook, url: "https://drive.google.com/file/d/1A-tH3kTgkczaAHpQpr3cigskiiTmOn7Z/view?usp=drive_link"}]}
+      - {week: 12, date: 03/25/26, topic: "Bound states and resonances 2", links: [{label: notes, url: "https://drive.google.com/file/d/1d3RzrzPyah7IZQcNYocsv3jrmLxeyaDd/view?usp=drive_link"}]}
+      - {week: 13, date: 03/30/26, topic: "Homework review and discussion (integrals of Legendre polynomials)", links: [{label: notes, url: "https://drive.google.com/file/d/196PY8rDLT22wJMEewzVIbdiEFJ4jVBBg/view?usp=drive_link"}]}
+      - {week: 13, date: 04/01/26, topic: "Permutations and two identical particles", links: [{label: notes, url: "https://drive.google.com/file/d/185DrSb5deFdL73lqgxuG-32pzaiCS8I-/view?usp=drive_link"}]}
+      - {week: 14, date: 04/06/26, topic: "Two-electron states and application to helium", links: [{label: notes, url: "https://drive.google.com/file/d/18540Wdj6JUvLcmyd6r-oJBCQF30qOsyb/view?usp=drive_link"}]}
+      - {week: 14, date: 04/08/26, topic: "Multiparticle states and a first look at DFT", links: [{label: notes, url: "https://drive.google.com/file/d/1CB7040V0n2YawOsDELNtdMw2FRfwi1e6/view?usp=drive_link"}, {label: short introduction to DFT, url: "https://drive.google.com/file/d/1CpYsP_uaQdHS8bnecFO9IEyMDG412CW8/view?usp=drive_link"}]}
+      - {week: 15, date: 04/13/26, topic: "Path integral: introduction", links: [{label: notes, url: "https://drive.google.com/file/d/1hRxn6zVcgZdW7TTgAaooUuLSNa9NhD2K/view?usp=drive_link"}]}
+      - {week: 15, date: 04/15/26, topic: "Path integral: the stationary-phase approximation", links: [{label: notes, url: "https://drive.google.com/file/d/1hwk_8vc7_MkKJ82YtEeXUOEi2NsXllNH/view?usp=drive_link"}]}
+      - {week: 16, date: 04/20/26, topic: "Overview", links: [{label: notes, url: "https://drive.google.com/file/d/1SzCBBYKRccUaspq6mCw6-3MDWKrBON47/view?usp=drive_link"}]}
+      - {week: 17, date: "", topic: "Final exam (take-home)"}
+
+  - term: Spring 2025
+    number: PHYS 7230
+    name: Quantum Theory II
+    slug: quantum-theory-ii-spring-2025
+    instructor: "Mengxing Ye (JFB 305)"
+    time: "MW 12:55&ndash;2:50 PM"
+    textbook: >-
+      J. J. Sakurai and J. Napolitano, <i>Modern Quantum Mechanics</i>, 2nd ed. (Cambridge University Press, 2017),
+      ISBN 978-1108422413. Any edition is fine; homework and the syllabus follow the 2nd edition.
+    syllabus:
+      - "Weeks 1&ndash;6: review of Ch. 4 (symmetries); Ch. 5 (perturbation theory); Berry phase"
+      - "Weeks 7&ndash;14: Ch. 6 (scattering theory)"
+      - "Weeks 14&ndash;15: Ch. 7 (identical particles); path integral"
+      - "Week 16: review"
+    schedule:
+      - {week: 1, date: 01/06/25, topic: "Review: symmetries in QM", reading: "Ch. 4", links: [{label: notes, url: "https://drive.google.com/file/d/1P8z6DtdfmMhHZsrQL2E1vbNLmFZFjx4G/view?usp=drive_link"}]}
+      - {week: 1, date: 01/08/25, topic: "Review: symmetries (time reversal, lattice translation); time-independent perturbation theory", reading: "Ch. 4, 5.1", links: [{label: notes, url: "https://drive.google.com/file/d/1HeYzDET11xCK0h5i95UvpoNjLiKvXkzI/view?usp=drive_link"}]}
+      - {week: 2, date: 01/13/25, topic: "Time-independent perturbation theory: non-degenerate case", reading: "5.1", links: [{label: notes, url: "https://drive.google.com/file/d/17Wik0fh66Xayb8JpLQUHzo14M7XICgfg/view?usp=drive_link"}]}
+      - {week: 2, date: 01/15/25, topic: "Time-independent perturbation theory: degenerate case", reading: "5.2", links: [{label: notes, url: "https://drive.google.com/file/d/1KUHahUZjJ_KM54gWFH5UGWej8bRD5BUR/view?usp=drive_link"}]}
+      - {week: 3, date: 01/22/25, topic: "Applications: Stark effect and hydrogen-like atoms", reading: "5.1, 5.2 (Stark); 5.3 (hydrogen-like)", links: [{label: notes, url: "https://drive.google.com/file/d/1T5WWsq6dRcTBcG24DKePH36j_kXtkPFG/view?usp=drive_link"}]}
+      - {week: 4, date: 01/27/25, topic: "Applications, cont&rsquo;d; variational method", reading: "5.3, 5.4", links: [{label: notes, url: "https://drive.google.com/file/d/16JCnEFm3CVBcpKvDSNv9ujA67R9TFNXR/view?usp=drive_link"}]}
+      - {week: 4, date: 01/29/25, topic: "Berry phase in QM", reading: "3rd ed. 5.6; 2nd ed. Supplement I; additional reading: D. Tong, <a href=\"https://www.damtp.cam.ac.uk/user/tong/qhe/qhe.pdf\">Lectures on the Quantum Hall Effect</a>, Ch. 1, 2.1, 2.2", links: [{label: notes, url: "https://drive.google.com/file/d/1HOiXiSClZLUo5sldaaIGdB4hW51DWvZc/view?usp=drive_link"}]}
+      - {week: 5, date: 02/03/25, topic: "Time-dependent potential: interaction picture", reading: "5.5", links: [{label: notes, url: "https://drive.google.com/file/d/1t_xrJ8y6nEEFi_6o8DnA62wMI8cUhDCB/view?usp=drive_link"}]}
+      - {week: 5, date: 02/05/25, topic: "Time-dependent perturbation theory 1", reading: "5.7", links: [{label: notes, url: "https://drive.google.com/file/d/1CA3ntyn2YeagOXXHr6xpD7wLgQ59_VPe/view?usp=drive_link"}, {label: "Mathematica demo (transition probability and rate)", url: "https://drive.google.com/file/d/1lqSX7qsHfSipFKudYDCkm_zDKzodLzX-/view?usp=drive_link"}]}
+      - {week: 6, date: 02/10/25, topic: "Time-dependent perturbation theory 2", reading: "5.7, 5.9", links: [{label: notes, url: "https://drive.google.com/file/d/1pRtu6rPSoLLBlCvBTI2ZZ6nIFDzUnUsR/view?usp=drive_link"}]}
+      - {week: 6, date: 02/12/25, topic: "Time-dependent perturbation theory 3; application to scattering", reading: "5.9, 6.1", links: [{label: notes, url: "https://drive.google.com/file/d/1zIlZwcVXB38heOlwgG__nboi24T7Ia8S/view?usp=drive_link"}]}
+      - {week: 7, date: 02/19/25, topic: "Introduction to scattering: transition rate, cross section, examples", reading: "6.1, first part of 6.3", links: [{label: notes, url: "https://drive.google.com/file/d/1LN2EhPyVkVAuHUa5Aj0YWbqNzeD-zMwz/view?usp=drive_link"}]}
+      - {week: 8, date: 02/24/25, topic: "Scattering amplitude 1", reading: "6.2", links: [{label: notes, url: "https://drive.google.com/file/d/1Tt59ibW32hjB6UKiedemz_7DSCzUZsvy/view?usp=drive_link"}, {label: "complex analysis notes (Edinburgh)", url: "https://www.maths.ed.ac.uk/~jmf/Teaching/MT3/ComplexAnalysis.pdf"}, {label: "complex analysis quick notes (RPI)", url: "https://dept.rpi.edu/phys/Courses/PHYS6520/NotesOnComplexAnalysis.pdf"}, {label: "residue theorem", url: "https://en.wikipedia.org/wiki/Residue_theorem"}, {label: "Lippmann&ndash;Schwinger and wave packets (H. Murayama)", url: "http://hitoshi.berkeley.edu/221B/scattering1.pdf"}]}
+      - {week: 8, date: 02/26/25, topic: "Scattering amplitude 2", reading: "6.2, 6.3", links: [{label: notes, url: "https://drive.google.com/file/d/1jAgK_E0mWUr-U9TbbnLJT5BjNImIRRJC/view?usp=drive_link"}]}
+      - {week: 9, date: 03/03/25, topic: "Partial waves and phase shifts 1", reading: "6.4", links: [{label: notes, url: "https://drive.google.com/file/d/15mcgQKVcS8RE88C0NbPxL32WuM3zUzol/view?usp=drive_link"}]}
+      - {week: 9, date: 03/05/25, topic: "Partial waves and phase shifts 2", reading: "6.4", links: [{label: notes, url: "https://drive.google.com/file/d/106pG2N_SK2Oq_fu1g5dAinRinx1hckDb/view?usp=drive_link"}]}
+      - {week: 10, date: "", topic: "Spring break"}
+      - {week: 11, date: "", topic: "Office hours Friday 2&ndash;5 PM"}
+      - {week: 12, date: 03/24/25, topic: "Review of partial-wave methods", reading: "6.4; for spherical Bessel functions see Ch. 3.7 up to Eq. (3.7.27)", links: [{label: notes, url: "https://drive.google.com/file/d/1Zv5bH3_6SWev86MP4jGdA9BTIr-3Av6N/view?usp=drive_link"}]}
+      - {week: 12, date: 03/26/25, topic: "Eikonal approximation (high-energy scattering)", reading: "6.5", links: [{label: notes, url: "https://drive.google.com/file/d/1acSN-4QDetRgK0iMCyDNaJW7q9B-yVWF/view?usp=drive_link"}]}
+      - {week: 13, date: 03/31/25, topic: "Low-energy scattering and bound states", reading: "6.6", links: [{label: notes, url: "https://drive.google.com/file/d/1jvqU_W5rmek2v145feZE-5zdV8z8HbAg/view?usp=drive_link"}, {label: Mathematica notebook, url: "https://drive.google.com/file/d/19MZ9P2dR9GtlkwKs0yORlnKHHLRgFVqJ/view?usp=drive_link"}, {label: "scattering notes (H. Murayama)", url: "https://drive.google.com/file/d/1pLhr57QKMKvPtyeGA7hB9OP98Xd28ZBF/view?usp=drive_link"}]}
+      - {week: 13, date: 04/02/25, topic: "Resonance", reading: "6.7", links: [{label: notes, url: "https://drive.google.com/file/d/1HZPzgDPl20qOZ2ZOmIhw5kAZRoy6Puka/view?usp=drive_link"}, {label: "scattering notes (H. Murayama)", url: "https://drive.google.com/file/d/1pLhr57QKMKvPtyeGA7hB9OP98Xd28ZBF/view?usp=drive_link"}]}
+      - {week: 14, date: 04/07/25, topic: "Resonance, cont&rsquo;d; symmetries in scattering", links: [{label: notes, url: "https://drive.google.com/file/d/1qzaXQ3nOyE4SKjRUuC8UB7XfO0eRf2fj/view?usp=drive_link"}]}
+      - {week: 14, date: 04/09/25, topic: "Permutations and two identical particles", reading: "7.1&ndash;7.3", links: [{label: notes, url: "https://drive.google.com/file/d/1-tcAddvyCKc1qpy9iY2etXLujshcsVJq/view?usp=drive_link"}]}
+      - {week: 15, date: 04/14/25, topic: "Helium and multiparticle states", reading: "7.4&ndash;7.5", links: [{label: notes, url: "https://drive.google.com/file/d/1jc50etz-C2NMgWe_gsBS3xbXVoX65IFu/view?usp=drive_link"}]}
+      - {week: 15, date: 04/16/25, topic: "Path integral in QM", links: [{label: notes, url: "https://drive.google.com/file/d/1Eax6lYiuAQOpHqH_gQehIzhLKFG6GHdX/view?usp=drive_link"}]}
+      - {week: 16, date: 04/21/25, topic: "Overview"}
+      - {week: 17, date: 04/28/25, topic: "Final exam (take-home)"}
+
+  - term: Fall 2024
+    number: PHYS 7550
+    name: Group Theory
+    slug: group-theory-fall-2024
+    instructor: "Mengxing Ye (JFB 305)"
+    time: "MW 9:40&ndash;11:00 AM"
+    location: JFB 210
+    description: >-
+      Elementary group theory and its applications in physics: discrete groups and their representations,
+      Lie groups and Lie algebras, and applications to quantum mechanical systems.
+    textbook: >-
+      No required textbook; readings are suggested for each lecture.
+      In the schedule, T refers to Tinkham and A to Arovas (see references).
+    references:
+      - "D. Arovas, <a href=\"https://courses.physics.ucsd.edu/2016/Spring/physics220/LECTURES/GROUP_THEORY.pdf\">Lecture Notes on Group Theory in Physics</a> (UC San Diego)"
+      - "M. S. Dresselhaus, G. Dresselhaus, and A. Jorio, <i>Group Theory: Application to the Physics of Condensed Matter</i> (Springer); <a href=\"https://web.mit.edu/course/6/6.734j/www/group-full02.pdf\">lecture-notes version</a>"
+      - "M. Tinkham, <a href=\"https://books.google.com/books?id=oe7DAgAAQBAJ\"><i>Group Theory and Quantum Mechanics</i></a> (Dover)"
+      - "A. Zee, <i>Group Theory in a Nutshell for Physicists</i> (Princeton University Press, 2016)"
+      - "H. Georgi, <a href=\"https://library.oapen.org/bitstream/handle/20.500.12657/50876/9780429967764.pdf\"><i>Lie Algebras in Particle Physics</i></a> (open access)"
+    schedule:
+      - {week: 1, date: 08/19/24, topic: "Introduction: symmetries in QM", reading: "T Ch. 1; A 1.2", links: [{label: notes, url: "https://drive.google.com/file/d/1geGYE5YwNj48BxcwSdPIBtPhyeaRznum/view?usp=sharing"}]}
+      - {week: 1, date: 08/21/24, topic: "Introduction: definition of a group, group multiplication", reading: "T 2-1, 2-2; A 1.3.1, 1.3.2, 1.3.4", links: [{label: notes, url: "https://drive.google.com/file/d/1Z0y1zifDEHBveR_r2FRfs6gtShE6a_tv/view?usp=sharing"}]}
+      - {week: 2, date: 08/26/24, topic: "Finite discrete groups: representations, rearrangement theorem, subgroups, cosets", links: [{label: notes, url: "https://drive.google.com/file/d/18X6pqAGXuYJFZ1PUXE-_I_WuqrUPPYwl/view?usp=sharing"}]}
+      - {week: 2, date: 08/28/24, topic: "Finite discrete groups: normal subgroups, quotient groups", links: [{label: notes, url: "https://drive.google.com/file/d/14kAWP-tGv9nEmO4hymHYcgv0tSZxrlvs/view?usp=sharing"}]}
+      - {week: 3, date: 09/02/24, topic: "No lecture"}
+      - {week: 3, date: 09/04/24, topic: "Finite discrete groups: conjugacy classes, (semi)direct products", links: [{label: notes, url: "https://drive.google.com/file/d/1I5U3oK0KiZB-hwDFCFg5MmjxQUa8VDgC/view?usp=sharing"}, {label: "HW 1 (due Sep 18, via Canvas)", url: "https://drive.google.com/file/d/1cFDXPRPzDy9xVxxLn94xyDtA6rskzgfk/view?usp=sharing"}, {label: "Mathematica notebook: multiplication tables and conjugacy classes", url: "https://drive.google.com/file/d/1bdDbhZG50PsOJwiu9FQcEkFa5Vizk752/view?usp=sharing"}]}
+      - {week: 4, date: 09/09/24, topic: "Class multiplication; spontaneous symmetry breaking; brief introduction to Lie groups and algebras", links: [{label: notes, url: "https://drive.google.com/file/d/1yTdAOhNts8lGiZym5alARKXmdMmOj-FC/view?usp=drive_link"}]}
+      - {week: 4, date: 09/11/24, topic: "Group representations: basic definitions", links: [{label: notes, url: "https://drive.google.com/file/d/1-LXR5ZMGoHfO5Oc15NNSCd1QT1MfUeW4/view?usp=sharing"}]}
+      - {week: 5, date: 09/16/24, topic: "Great orthogonality theorem, part 1", links: [{label: notes, url: "https://drive.google.com/file/d/1xNGz8iHWWrbti7hPJ-ovDO8FXmLeGtJS/view?usp=sharing"}]}
+      - {week: 5, date: 09/18/24, topic: "Great orthogonality theorem, part 2", links: [{label: notes, url: "https://drive.google.com/file/d/11uF0qrRVz2ofE0TU7v_jNmnNxWuU2AOZ/view?usp=sharing"}]}
+      - {week: 6, date: 09/23/24, topic: "Group characters", links: [{label: notes, url: "https://drive.google.com/file/d/1UB6Rop1w9QGJLYpEW3DZaQQCTIaEJtyC/view?usp=drive_link"}]}
+      - {week: 6, date: 09/25/24, topic: "More on character tables; direct sums and direct products of representations", links: [{label: notes, url: "https://drive.google.com/file/d/1a4FLJ8MPHhy2KsrLuqybzxLPAkIjXPyM/view?usp=drive_link"}, {label: "HW 1 solution", url: "https://drive.google.com/file/d/1lwXu999Ugq9EsgHg0rPjRXqe4UxgPiMo/view?usp=drive_link"}, {label: "HW 2 (due Oct 11, via Canvas)", url: "https://drive.google.com/file/d/103qlGqaPeiNnFiDSq_eg1b9HfBN4_uOj/view?usp=drive_link"}]}
+      - {week: 7, date: 09/30/24, topic: "Applications to (quantum) mechanical systems I", links: [{label: notes, url: "https://drive.google.com/file/d/1GTGCedHQZyy79ORhCQ2QciKgjxSNJnRi/view?usp=drive_link"}]}
+      - {week: 7, date: 10/02/24, topic: "Applications II: coupled oscillators", links: [{label: notes, url: "https://drive.google.com/file/d/18RPuM9-CApaA2moCnoxNbUljJKzoEuvA/view?usp=sharing"}]}
+      - {week: 8, date: "", topic: "Fall break"}
+      - {week: 9, date: 10/14/24, topic: "Applications III: coupled oscillators", links: [{label: notes, url: "https://drive.google.com/file/d/1hNnhmc7r_FHrKmr7VF8ULV9NDgq0yHAr/view?usp=sharing"}]}
+      - {week: 9, date: 10/16/24, topic: "Applications IV: selection rules in optical transitions", links: [{label: notes, url: "https://drive.google.com/file/d/1Rpmbd-xEym3hY9Qb2OKKxn2MWr1tLPi_/view?usp=drive_link"}]}
+      - {week: 10, date: 10/21/24, topic: "Introduction to Lie groups: SO(2)", links: [{label: notes, url: "https://drive.google.com/file/d/1sizb2dtnEc4CmR7dDeY5lsHgS7yQReJi/view?usp=drive_link"}]}
+      - {week: 10, date: 10/23/24, topic: "SO(3): irreducible representations from the highest-weight construction", links: [{label: notes, url: "https://drive.google.com/file/d/1r3Rgxr6AxTfLNqyfzFJ22_EeZW6cGkNq/view?usp=drive_link"}]}
+      - {week: 11, date: 10/28/24, topic: "SO(3) characters, orthogonality, Haar measure; SU(2); direct products of irreducible representations", links: [{label: notes, url: "https://drive.google.com/file/d/16pi0Nu5M0EmCdZlHP1y8aQksU9YNcXtT/view?usp=drive_link"}]}
+      - {week: 11, date: 10/30/24, topic: "Direct products of irreducible representations, cont&rsquo;d; adjoint representation", links: [{label: notes, url: "https://drive.google.com/file/d/1QUmqveC3mvWyJt24jYk2tqX2vo904f-u/view?usp=sharing"}, {label: "HW 3 (due Nov 11, via Canvas)", url: "https://drive.google.com/file/d/1PPbWLmD-dVtUKb-YqUmgA7wqR_EKKZaq/view?usp=drive_link"}]}
+      - {week: 12, date: 11/04/24, topic: "Roots, weights, and application to SU(3), part I", links: [{label: notes, url: "https://drive.google.com/file/d/103R2kfTRQMwOIZXBglgvx3iWN78KRjns/view?usp=sharing"}]}
+      - {week: 12, date: 11/06/24, topic: "Roots, weights, and SU(3), part II", links: [{label: notes, url: "https://drive.google.com/file/d/1qPhLHoLZmwNs--hmTCWLmaUbsH9gW0ju/view?usp=drive_link"}]}
+      - {week: 13, date: 11/11/24, topic: "Root vectors of SU(3); constraints on weight vectors", links: [{label: notes, url: "https://drive.google.com/file/d/1A1_x4heKBraQ9flHJmTnIH3nDkoWSx6l/view?usp=drive_link"}]}
+      - {week: 13, date: 11/13/24, topic: "Positive weights and simple roots; constructing the Lie algebra and its irreducible representations from simple roots", links: [{label: notes, url: "https://drive.google.com/file/d/1x4-VN8SmWNUqT1A_d83uIDLtFsZ_lXVJ/view?usp=drive_link"}]}
+      - {week: 14, date: 11/18/24, topic: "Application: hidden SO(4) symmetry of the hydrogen atom, part I", links: [{label: notes, url: "https://drive.google.com/file/d/169oOEJ1Oc5biRA32jPgcdBLiirkAB_Yy/view?usp=drive_link"}]}
+      # Old site links Part II to the same file as Part I. Replace with the Part II file if there is one.
+      - {week: 14, date: 11/20/24, topic: "Hidden SO(4) symmetry of the hydrogen atom, part II", links: [{label: notes, url: "https://drive.google.com/file/d/169oOEJ1Oc5biRA32jPgcdBLiirkAB_Yy/view?usp=drive_link"}]}
+      - {week: 15, date: 11/25/24, topic: "Group theory applications in Kondo anyon physics (guest lecture by Dr. Guangjie Li)"}
+      - {week: 15, date: 11/27/24, topic: "Application: coherent-state path integral of quantum spins", links: [{label: notes, url: "https://drive.google.com/file/d/1kDPjztMbS-LmyjErGyu5bQUFtzd7kNYy/view?usp=drive_link"}]}
+      - {week: 16, date: 12/02/24, topic: "Final presentations 1"}
+      - {week: 16, date: 12/04/24, topic: "Final presentations 2"}
+
+  - term: Spring 2024
+    number: PHYS 7230
+    name: Quantum Theory II
+
+developed: >-
+  New syllabi for PHYS 7550 Group Theory (first taught Fall 2024) and PHYS 7230 Quantum Theory II
+  (first taught Spring 2024).

@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Teaching | {% endblock %}
+{% block content %}
+<h1>Teaching</h1>
+<ul class="dated">
+  {% for c in teaching.courses %}
+  <li><span class="when">{{ c.term }}</span><span>{{ c.number }} {% if c.slug %}<a href="teaching/{{ c.slug }}.html">{{ c.name }}</a>{% else %}{{ c.name }}{% endif %}</span></li>
+  {% endfor %}
+</ul>
+<p class="small muted">Linked courses have the schedule and lecture notes. {{ teaching.developed }}</p>
+{% endblock %}

@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+{% from "_paper.html" import paper %}
+{% block title %}{{ topic.title }} | {% endblock %}
+{% block content %}
+<p class="crumbs"><a href="{{ root }}research.html">Research</a></p>
+<h1>{{ topic.long_title }}</h1>
+
+{% if topic.figure %}
+<figure class="topic-figure">
+  <img src="{{ root }}{{ topic.figure }}" alt="{{ topic.figure_alt }}">
+</figure>
+{% endif %}
+
+<p>{{ topic.description }}</p>
+{% if topic.questions %}
+<p class="questions-lead">Open questions include:</p>
+<ul class="questions">
+  {% for q in topic.questions %}<li>{{ q }}</li>{% endfor %}
+</ul>
+{% endif %}
+
+<h2>Work so far</h2>
+<ol class="papers">
+  {% for p in topic.papers %}{{ paper(p) }}{% endfor %}
+</ol>
+
+<nav class="topic-nav" aria-label="Other research directions">
+  {% for t in topics if t.slug != topic.slug %}<a href="{{ t.slug }}.html">{{ t.title }}</a>{% endfor %}
+</nav>
+{% endblock %}

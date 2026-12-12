@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{% endblock %}{{ site.name }}, University of Utah</title>
+<meta name="description" content="{{ site.name }}, condensed matter theory, Department of Physics and Astronomy, University of Utah.">
+<link rel="stylesheet" href="{{ root }}static/style.css?v={{ version }}">
+<link rel="icon" href="{{ root }}static/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="{{ root }}index.html">{{ site.name }}</a>
+    <nav class="nav" aria-label="Main">
+      {% for id, href, label in [("research", "research.html", "Research"), ("publications", "publications.html", "Publications"), ("talks", "talks.html", "Talks"), ("teaching", "teaching.html", "Teaching"), ("activities", "activities.html", "Activities")] %}
+      <a href="{{ root }}{{ href }}"{% if page == id %} aria-current="page"{% endif %}>{{ label }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+{% block content %}{% endblock %}
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    {{ site.name }} &middot; {{ site.department }}, {{ site.university }} &middot; <a href="mailto:{{ site.email }}">{{ site.email }}</a><br>
+    Last updated {{ updated }}
+  </div>
+</footer>
+</body>
+</html>

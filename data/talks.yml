@@ -1,0 +1,129 @@
+# Talks page. Source of truth: "Invited Talks" and "Other selected presentations" in ../../CV_MYe.tex.
+# Each talk has an id (used by research.yml), a title, optional `papers` (BibTeX keys shown as
+# "Related papers"), and a list of events. Event dates are YYYY-MM; events dated after the build month
+# are not shown until that month arrives. Talks are ordered by their most recent event, newest first.
+# Optional per-event `link` (slides, recording, program page).
+# "Invitations declined" in the CV is intentionally not shown on the website.
+
+talks:
+
+  - id: pcts-2027
+    title: ""          # title not yet announced
+    events:
+      - {type: Invited talk, event: "PCTS workshop &ldquo;Ultra Gapless Quantum Matter&rdquo;", place: "Princeton, NJ", date: 2027-02}
+
+  - id: orbital-2026
+    title: Orbital Magnetic Responses in Correlated Multiband Systems
+    papers: [ye2026orbital]
+    events:
+      - {type: Invited talk, event: "FTPI workshop &ldquo;New Developments in 2D Correlated Materials&rdquo;", place: "Minneapolis, MN", date: 2026-05}
+
+  - id: coadjoint-2024
+    title: Coadjoint Orbit Effective Field Theory of a Fermi Surface in a Magnetic Field
+    papers: [ye2025coadjoint, ye2025berry]
+    events:
+      - {type: Seminar, event: "Follow-on program at KITP", date: 2024-12}
+      - {type: Invited talk, event: "International Conference on the Fundamentals of Quantum Matter", place: "Beijing &amp; online", date: 2024-11}
+      - {type: Seminar, event: "National University of Singapore", date: 2024-11}
+
+  - id: orbital-2024
+    title: Field theory approaches to orbital magnetic responses in interacting multi-band systems
+    papers: [ye2026orbital]
+    events:
+      - {type: Invited talk, event: "EPiQS Investigator Symposium 2024", place: "La Jolla, CA", date: 2024-08}
+
+  - id: ultrafast-2024
+    title: Ultrafast dynamics in quantum magnets
+    papers: [seifert2022ultrafast, allington2025distinct]
+    events:
+      - {type: Invited talk, event: "APS March Meeting", place: "Minneapolis, MN", date: 2024-03}
+      - {type: Seminar, event: "University of California, San Diego", date: 2024-02}
+      - {type: Invited talk, event: "KITP workshop &ldquo;Dynamical Response and Transport in Quantum Magnets&rdquo;", place: "Santa Barbara, CA", date: 2023-08}
+
+  - id: orbital-2023
+    title: A field theory approach to orbital magnetic responses in quantum many-body systems
+    papers: [ye2026orbital]
+    events:
+      - {type: Invited talk, event: "ICTP conference &ldquo;Fractionalization and Emergent Gauge Fields in Quantum Matter&rdquo;", place: "Trieste, Italy", date: 2023-12}
+      - {type: Invited talk, event: "Kadanoff Center workshop &ldquo;Non-Fermi Liquids: Recent Developments and Future Prospects&rdquo;", place: "Chicago, IL", date: 2023-10}
+
+  - id: pseudogap-vertex-2023
+    title: Crucial role of vertex corrections for the magnetic pseudogap
+    papers: [ye2023crucial]
+    events:
+      - {type: Invited talk, event: "FTPI workshop &ldquo;Recent Advances in Superconductivity&rdquo;", place: "Gainesville, FL", date: 2023-12}
+      - {type: Invited talk, event: "KITP workshop &ldquo;Electron Correlations beyond the Quasiparticle Paradigm: Theory and Experiment&rdquo;", place: "Santa Barbara, CA", date: 2023-09}
+
+  - id: pseudogap-thermal-2022
+    title: Thermal evolution of pseudogap due to magnetic fluctuations
+    papers: [ye2023location]
+    events:
+      - {type: Invited talk, event: "MPI for Solid State Research workshop &ldquo;Correlations in Novel Quantum Materials 2023&rdquo;", place: "Stuttgart, Germany", date: 2023-07}
+      - {type: Seminar, event: "University of California, Los Angeles", date: 2023-04}
+      - {type: Seminar, event: "Harvard University", date: 2022-03}
+      - {type: Invited talk, event: "Aspen Center for Physics 2022 Winter Conference &ldquo;New directions in strong correlation physics: From strange metals to topological superconductivity&rdquo;", place: "Aspen, CO", date: 2022-01}
+
+  - id: vdw-2022
+    title: Ultrafast dynamics in van der Waals magnets
+    papers: [seifert2022ultrafast, shan2021giant]
+    events:
+      - {type: Invited talk, event: "Highly Frustrated Magnetism 2022", place: "Paris &amp; online", date: 2022-06}
+      - {type: Seminar, event: "Dartmouth College", date: 2022-02}
+      - {type: Seminar, event: "University of Tennessee", date: 2021-11}
+      - {type: Seminar, event: "CIQC Joint Meeting with Quantum Foundry", place: "online", date: 2021-08}
+
+  - id: mit-2022
+    title: Interaction driven metal-insulator transition with charge fractionalization
+    papers: [xu2022metal]
+    events:
+      - {type: Invited talk, event: "5th EPiQS Postdoctoral Symposium", place: "Beverly, MA", date: 2022-05}
+
+  - id: emergent-2022
+    title: Understanding emergent quantum phenomena in the real world
+    events:
+      - {type: Seminar, event: "University of Connecticut", date: 2022-03}
+      - {type: Colloquium, event: "University of Kentucky", date: 2022-03}
+      - {type: Colloquium, event: "University of Utah", date: 2022-03}
+      - {type: Colloquium, event: "Dartmouth College", date: 2022-02}
+      - {type: Seminar, event: "University of California, Irvine", date: 2022-02}
+      - {type: Seminar, event: "Penn State University", date: 2022-02}
+      - {type: Colloquium, event: "Carnegie Mellon University", date: 2022-02}
+      - {type: Seminar, event: "Florida State University", date: 2022-02}
+      - {type: Colloquium, event: "University of Texas, Austin", date: 2022-02}
+
+  - id: kitaev-phonon-2022
+    title: Phonon dynamics in the Kitaev quantum spin liquids
+    papers: [ye2020phonon, feng2021temperature]
+    events:
+      - {type: Invited talk, event: "APS March Meeting", place: "Chicago, IL", date: 2022-03}
+
+  - id: kagome-2021
+    title: Charge orders in kagome metals
+    papers: [park2021electronic, zhao2021cascade, li2022rotation]
+    events:
+      - {type: Seminar, event: "Aspen Center for Physics working group on condensed matter physics", place: "Aspen, CO", date: 2021-08}
+      - {type: Invited talk, event: "4th EPiQS Postdoctoral Symposium", place: "online", date: 2021-05}
+
+  - id: phonon-hall-2020
+    title: Phonon Hall viscosity in magnetic insulators
+    papers: [ye2021phonon]
+    events:
+      - {type: Invited talk, event: "KITP program &ldquo;Correlated Systems with Multicomponent Local Hilbert Spaces&rdquo;", place: "online", date: 2020-11, link: "http://online.kitp.ucsb.edu/online/correlated20/", link_label: "online talk"}
+
+  - id: hubbard-2020
+    title: "The Hubbard model on a triangular lattice: pseudogap due to spin-density-wave fluctuations"
+    papers: [ye2019hubbard]
+    events:
+      - {type: Invited talk, event: "Summer Seminars for Correlated Electrons and Frustrated Magnets", place: "online", date: 2020-09, link: "https://drive.google.com/file/d/1XoOfYvBw-F0tdHWnw7kNajfZ7-wnGP14/view", link_label: "online talk"}
+
+  - id: thermal-hall-2019
+    title: Quantization of the thermal Hall conductivity at small Hall angles
+    papers: [ye2018quantization]
+    events:
+      - {type: Invited talk, event: "APS March Meeting", place: "Boston, MA", date: 2019-03}
+      - {type: Seminar, event: "University of California, Santa Barbara", date: 2018-05}
+
+# Discussion sessions led (CV: "Other selected presentations").
+discussions:
+  - {title: "Leading discussions on ultrafast dynamics in quantum magnets", event: "KITP program &ldquo;A New Spin on Quantum Magnets&rdquo;", date: 2023-08}
+  - {title: "Co-leading discussions on kagome metals", event: "Aspen Center for Physics 2023 summer workshop &ldquo;Enigmas and Challenges in Quantum Materials&rdquo;", date: 2023-07}

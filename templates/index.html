@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="profile">
+  {% if site.photo %}<img class="photo" src="{{ site.photo }}" alt="{{ site.name }}">{% endif %}
+  <h1>{{ site.name }}</h1>
+  <p class="position">{{ site.title }}<br>{{ site.department }}<br>{{ site.university }}</p>
+  <p class="contact"><a href="mailto:{{ site.email }}">{{ site.email }}</a> &middot; Office {{ site.office }}{% for l in site.links %} &middot; <a href="{{ l.url }}">{{ l.label }}</a>{% endfor %}</p>
+</section>
+
+<p>{{ site.bio }}</p>
+
+<h2>Research interests</h2>
+<p>{{ intro }}</p>
+<ul class="topics">
+  {% for t in topics %}
+  <li><a href="research/{{ t.slug }}.html">{{ t.title }}</a>: {{ t.summary }}</li>
+  {% endfor %}
+</ul>
+
+<section class="join" id="join">
+  <h2>Join us</h2>
+  <p>{{ site.join.grad }}</p>
+  <p>{{ site.join.postdoc }}</p>
+</section>
+{% endblock %}

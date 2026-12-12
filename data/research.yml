@@ -1,0 +1,92 @@
+# Research directions. Each topic gets its own page, research/<slug>.html.
+# Sources: Mengxing's research statement and her own notes (see CLAUDE.md, rule 4). Public text only:
+# no unpublished results or funding details.
+#
+#   title:       short name, used on the home page and in links.
+#   long_title:  page heading.
+#   summary:     one sentence, shown on the home page and the Research overview.
+#   description: one short paragraph (plain prose, about 100 words).
+#   questions:   a few open questions, shown at the end of the description.
+#   figure:      cartoon shown on the page and the Research overview (path under static/); figure_alt describes it.
+#   papers:      "Work so far": publications only, no text (BibTeX keys; shown newest first).
+# The Publications page does not use this file: it lists papers marked selected = {true} in papers.bib.
+
+intro: >-
+  My research applies quantum many-body theory to correlated electron systems. The aim is to identify
+  properties of novel quantum matter that experiments can observe, and to find ways to control them.
+  I am particularly interested in field-theoretic descriptions of the collective behavior of many-body
+  states, such as the dynamics of a Fermi surface. My current work is organized around three directions.
+
+topics:
+
+  - slug: quantum-geometric-metals
+    title: Quantum-geometric metals
+    long_title: Electromagnetic responses and collective phenomena in quantum-geometric metals
+    summary: >-
+      How the geometry of Bloch wave functions and electron interactions together shape electromagnetic
+      responses and correlated phases of metals.
+    description: >-
+      The Bloch wave functions of multiband materials carry geometric information, the Berry curvature and the
+      quantum metric, known together as quantum geometry. In metals where quantum geometry matters at low
+      energies, which I call quantum-geometric metals, it shapes how electrons respond to electric and magnetic
+      fields and which correlated phases form. Moir&eacute; materials and rhombohedral graphene now realize
+      narrow bands with tunable quantum geometry and strong interactions, and their orbital magnetism can
+      dominate the magnetic response. I develop field-theoretic and many-body methods that treat quantum
+      geometry and interactions on an equal footing, organized by quantities that are invariant under both
+      electromagnetic gauge transformations and the gauge freedom of the Bloch basis. Some of these approaches
+      apply to insulating states as well.
+    questions:
+      - How do quantum oscillations behave in narrow and flat bands, where semiclassical quantization fails?
+      - What sets the orbital magnetization, the magnetic susceptibility, and the magnetoelectric responses of correlated electrons beyond mean-field theory?
+      - How does quantum geometry enter the interactions, and which phases, such as unconventional superconductivity, does it favor?
+    figure: static/img/research/quantum-geometric-metals.svg
+    figure_alt: >-
+      Cartoon of a Fermi surface in a magnetic field, with quantized orbits and the Berry curvature of the
+      Bloch states in momentum space.
+    papers: [ye2026semiclassical, huecker2026flat, ye2026orbital, fernandes2026loop, ye2025berry, ye2025coadjoint, park2021electronic, ying2021current]
+
+  - slug: non-fermi-liquids
+    title: Non-Fermi liquids and quantum criticality
+    long_title: Non-Fermi liquids and quantum criticality
+    summary: >-
+      Metals and other gapless states without quasiparticles, including strange metals and quantum critical
+      points such as interaction-driven metal&ndash;insulator transitions.
+    description: >-
+      The quasiparticle concept underlies our understanding of metals, yet it fails near quantum critical points
+      and in strange metals, whose resistivity is linear in temperature down to the lowest temperatures in
+      materials as different as cuprates, heavy-fermion compounds and moir&eacute; systems. Related behavior
+      appears at continuous metal&ndash;insulator transitions, where the electron can fractionalize. I study
+      these states with higher-dimensional (coadjoint-orbit) bosonization, which describes the collective shape
+      fluctuations of the whole Fermi surface, as well as with conventional many-body methods. This work is part
+      of the Targeted Simons Research Group on Strange Metals.
+    questions:
+      - How do quantum oscillations change when quasiparticles are absent, and is quantum geometry still well defined?
+      - What can new probes beyond dc transport reveal about metals without quasiparticles?
+      - How do disorder and critical fluctuations together control transport at a continuous metal&ndash;insulator transition?
+    figure: static/img/research/non-fermi-liquids.svg
+    figure_alt: >-
+      Cartoon phase diagram: temperature against a tuning parameter, with an ordered or insulating phase, a
+      Fermi liquid, and a quantum critical region above a quantum critical point.
+    papers: [ye2025coadjoint, ye2023location, ye2023crucial, xu2022metal, ye2019hubbard]
+
+  - slug: ultrafast-control
+    title: Ultrafast control of quantum materials
+    long_title: Ultrafast control and excitations in correlated electron systems
+    summary: >-
+      Using intense light to excite, probe and control correlated materials, from magnetism to optical
+      properties.
+    description: >-
+      Intense ultrafast light drives quantum materials far from equilibrium, and coherent periodic driving
+      (Floquet engineering) can change their electronic bands, exchange interactions and optical responses.
+      Light couples to electrons through the same bonds and orbitals that determine a crystal&rsquo;s electronic
+      and magnetic structure, so what can be controlled depends on the microscopic mechanism and on the
+      frequency, polarization and intensity of the light. I develop microscopic theories of these mechanisms in
+      correlated materials and connect them to pump&ndash;probe experiments.
+    questions:
+      - How does light couple to magnetic order, and how can the order be read out optically?
+      - How do coherent driving and heating compete in correlated materials?
+    figure: static/img/research/ultrafast-control.svg
+    figure_alt: >-
+      Cartoon of a light pulse driving a layered magnet with up and down spins, and a second pulse probing the
+      response.
+    papers: [allington2025distinct, seifert2022ultrafast, shan2021giant]

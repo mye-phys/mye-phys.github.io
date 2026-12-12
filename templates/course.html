@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}{{ course.name }}, {{ course.term }} | {% endblock %}
+{% block content %}
+<p class="crumbs"><a href="{{ root }}teaching.html">Teaching</a> /</p>
+<h1>{{ course.number }} {{ course.name }}, {{ course.term }}</h1>
+{% if archival_note %}<p class="notice">{{ archival_note }}</p>{% endif %}
+
+<dl class="facts">
+  {% if course.instructor %}<dt>Instructor</dt><dd>{{ course.instructor }}</dd>{% endif %}
+  {% if course.time %}<dt>Time</dt><dd>{{ course.time }}</dd>{% endif %}
+  {% if course.location %}<dt>Location</dt><dd>{{ course.location }}</dd>{% endif %}
+  {% if course.textbook %}<dt>Textbook</dt><dd>{{ course.textbook }}</dd>{% endif %}
+</dl>
+
+{% if course.description %}<p>{{ course.description }}</p>{% endif %}
+
+{% if course.syllabus %}
+<h2>Syllabus</h2>
+<ul>{% for s in course.syllabus %}<li>{{ s }}</li>{% endfor %}</ul>
+{% endif %}
+
+{% if course.references %}
+<h2>References</h2>
+<ul>{% for r in course.references %}<li>{{ r }}</li>{% endfor %}</ul>
+{% endif %}
+
+{% if course.see_also %}<p>See also: <a href="{{ course.see_also.slug }}.html">{{ course.see_also.label }}</a>.</p>{% endif %}
+
+<h2>Schedule</h2>
+<div class="table-wrap">
+<table class="schedule">
+  <thead><tr><th>Wk</th><th>Date</th><th>Topic</th><th>Reading</th><th>Materials</th></tr></thead>
+  <tbody>
+  {% for r in course.schedule %}
+  <tr{% if not r.date %} class="break"{% endif %}>
+    <td>{{ r.week }}</td><td class="nowrap">{{ r.date }}</td><td>{{ r.topic }}</td><td class="small">{{ r.reading or "" }}</td>
+    <td class="small">{% for l in r.links or [] %}<a href="{{ l.url }}">{{ l.label }}</a>{% if not loop.last %}<br>{% endif %}{% endfor %}</td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% endblock %}

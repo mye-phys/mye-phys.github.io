@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% from "_paper.html" import paper %}
+{% block title %}Publications | {% endblock %}
+{% block content %}
+<h1>Selected publications</h1>
+<p>The full list is on {% for l in site.links %}<a href="{{ l.url }}">{{ l.label }}</a>{% if not loop.last %} and {% endif %}{% endfor %}. Bold marks my name; * marks equal contribution.</p>
+
+{% for y in years %}
+<section class="pub-year" id="y{{ y.year }}">
+  <h2>{{ y.year }}</h2>
+  <ol class="papers">
+    {% for p in y.papers %}{{ paper(p) }}{% endfor %}
+  </ol>
+</section>
+{% endfor %}
+{% endblock %}

@@ -1,0 +1,34 @@
+# Profile and site-wide settings. Shown at the top of the home page.
+
+name: Mengxing Ye
+title: Assistant Professor
+department: Department of Physics &amp; Astronomy
+university: University of Utah
+email: mengxing.ye@utah.edu
+office: LSSB W2218
+address: "115 S 1400 E, Salt Lake City, UT 84112"
+# Optional headshot, e.g. static/img/mengxing.jpg. Leave empty for no photo.
+photo: static/img/mengxing.jpg
+
+links:
+  - {label: Google Scholar, url: "https://scholar.google.com/citations?user=QatrV-QAAAAJ&hl=en"}
+  - {label: arXiv, url: "https://arxiv.org/search/advanced?advanced=&terms-0-operator=AND&terms-0-term=mengxing+Ye&terms-0-field=author&terms-1-operator=OR&terms-1-term=Meng-Xing+Ye&terms-1-field=author&classification-physics_archives=all&classification-include_cross_list=include&date-filter_by=all_dates&date-year=&date-from_date=&date-to_date=&date-date_type=submitted_date&abstracts=show&size=50&order=-announced_date_first"}
+
+bio: >-
+  I am a theoretical condensed matter physicist. I received my PhD in physics from the University of Minnesota
+  in 2019, advised by Andrey Chubukov, and was a postdoctoral researcher at the Kavli Institute for Theoretical
+  Physics (KITP), UC Santa Barbara, from 2019 to 2023, including as an EPiQS Moore Postdoctoral Fellow.
+  I joined the University of Utah in 2023.
+
+# "Join us" section, shown under the profile on the home page.
+join:
+  grad: >-
+    I am looking for motivated graduate students. Prospective students apply to the
+    <a href="https://www.physics.utah.edu/graduate-programs/gradadmission/">PhD program in Physics &amp; Astronomy</a>;
+    if you are applying, or are already at Utah, and are interested in working with me, please email me.
+  # Postdoc details (start date, how to apply) can be added to this text when available.
+  postdoc: >-
+    I have an opening for a postdoctoral researcher. Interested candidates are welcome to contact me by email.
+
+funding: >-
+  My research is supported by the Simons Foundation.

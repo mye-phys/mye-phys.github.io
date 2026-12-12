@@ -1,0 +1,14 @@
+# Activities page (replaces "Other Activities" on the old site).
+# Source of truth: "Service and Leadership" in ../../CV_MYe.tex. Only organizing and editorial work is shown
+# (Mengxing's choice): reviewing, University of Utah service and department committee work are left out.
+
+sections:
+  - heading: Organizing
+    entries:
+      - {text: "Co-organizer, KITP program &ldquo;Quantum Geometry Meets Correlation, Symmetry Breaking and Topology&rdquo;", when: "Spring 2027"}
+      - {text: "Co-organizer, Dirac &amp; Weyl Semimetals focus topic, APS Global Physics Summit", when: "Apr 2027"}
+      - {text: "Co-organizer, EPiQS Postdoctoral Symposium (Austin, TX, 2023; Salt Lake City, UT, 2024; Pasadena, CA, 2025)", when: "2023&ndash;2025"}
+
+  - heading: Editorial
+    entries:
+      - {text: "Editorial Board Member, <i>Communications Physics</i>", when: "since Oct 2026"}

@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Activities | {% endblock %}
+{% block content %}
+<h1>Activities</h1>
+{% for s in sections %}
+<h2>{{ s.heading }}</h2>
+<ul class="dated">
+  {% for it in s.entries %}
+  <li><span class="when">{{ it.when or "" }}</span><span>{{ it.text }}</span></li>
+  {% endfor %}
+</ul>
+{% endfor %}
+{% endblock %}

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block title %}Talks | {% endblock %}
+{% block content %}
+<h1>Talks</h1>
+
+<h2>Selected talks</h2>
+{% for t in talks %}
+<div class="talk" id="{{ t.id }}">
+  <h3>{{ t.title }}</h3>
+  <ul class="dated">
+    {% for ev in t.events %}
+    <li><span class="when">{{ ev.when }}</span><span>{{ ev.type }}, {{ ev.event }}{% if ev.place %}, {{ ev.place }}{% endif %}{% if ev.link %} (<a href="{{ ev.link }}">{{ ev.link_label or "link" }}</a>){% endif %}</span></li>
+    {% endfor %}
+  </ul>
+</div>
+{% endfor %}
+
+{% if discussions %}
+<h2>Discussion sessions</h2>
+<ul class="dated">
+  {% for d in discussions %}
+  <li><span class="when">{{ d.when }}</span><span>{{ d.title }}, {{ d.event }}</span></li>
+  {% endfor %}
+</ul>
+{% endif %}
+{% endblock %}
