@@ -33,7 +33,7 @@ Personal research website for Mengxing Ye (condensed matter theory, Physics & As
 6. **Never put on the site:** the CV PDF, grant amounts or pending proposals, course enrollments, declined invitations, department committee work, thesis-committee lists, or unpublished results.
 7. **Style.** Plain scientific prose, first person, no rhetorical flourishes. Keep entries short: one-sentence summaries, two to four questions per direction, one paragraph of work so far. Prefer removing text to adding it.
 8. **Check before reporting.** Run `python3 build.py`, fix errors, look at the changed pages in the preview, and report warnings and any differences from the CV.
-9. **Publishing.** Once the GitHub repository exists: commit with a short message describing the change and push only after Mengxing approves. GitHub Pages serves `docs/`.
+9. **Publishing.** The repository is https://github.com/mye-phys/mye-phys.github.io (public; this folder is its working copy) and the live site is https://mye-phys.github.io, served by GitHub Pages from `docs/` on `main`. After a change is built and checked: commit with a short message describing the change, and push (`git push`) only after Mengxing approves. Check the live page a minute or two later. `.gitignore` keeps `REVIEW.md` and the original photo out of the public repository; keep private notes out the same way.
 
 ## Preview
 
